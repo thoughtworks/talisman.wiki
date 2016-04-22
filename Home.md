@@ -12,7 +12,6 @@
 
 * Add POT (point-in-time) scan
 * Add historical audit. Talisman needs to be configured to do a historical scan of all past commits and not just commits from this point on (when it gets installed). This will bring it on par with gitrob.
-* Potentially look into supporting pre-commit hooks in addition to pre-push hooks
 * Make it run as a server side hook?
 
 ####_Community & contribution help_
