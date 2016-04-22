@@ -4,11 +4,9 @@
 
 #####Near term
 
-* The website needs to be publicized once the install script that can put the talisman binary into a .git/hooks folder is ready
 * The list of detectors is hardcoded, needs to be specified in a talisman.yml file
 * The input parameters for the detectors are hardcoded, needs to be specified in a talisman.yml file
 * The only detector available is a file"NAME" detector, we need file content detectors for simple file contents
-
 
 #####Medium term
 
